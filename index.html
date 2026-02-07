@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STL File Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>STL File Viewer</h1>
+            <input type="file" id="fileInput" accept=".stl">
+            <label for="fileInput" class="button">Choose STL File</label>
+        </header>
+        <main>
+            <div id="viewer-container"></div>
+            <aside id="controls">
+                <h2>Controls</h2>
+                <div class="control-group">
+                    <h3>Transparency</h3>
+                    <label for="faceTransparency">Faces:</label>
+                    <input type="range" id="faceTransparency" min="0" max="1" step="0.05" value="1">
+                    <label for="edgeTransparency">Edges:</label>
+                    <input type="range" id="edgeTransparency" min="0" max="1" step="0.05" value="1">
+                </div>
+                <div class="control-group">
+                    <h3>Color Palettes</h3>
+                    <div id="colorPalettes">
+                        <button class="color-button" data-color="#007bff">Blue</button>
+                        <button class="color-button" data-color="#28a745">Green</button>
+                        <button class="color-button" data-color="#dc3545">Red</button>
+                        <button class="color-button" data-color="#6c757d">Grey</button>
+                        <button class="color-button" data-color="#ffffff">White</button>
+                        <button class="color-button" data-color="#000000">Black</button>
+                    </div>
+                </div>
+                <button id="exportButton" class="button">Export as JPEG</button>
+            </aside>
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

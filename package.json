@@ -1,0 +1,40 @@
+{
+  "name": "stlfile-viewer",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --windows",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A standalone STL file viewer.",
+  "devDependencies": {
+    "electron": "^40.2.1",
+    "electron-builder": "^26.7.0"
+  },
+  "build": {
+    "appId": "com.example.stlfileviewer",
+    "productName": "STLFileViewer",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "**/*",
+      "!**/*.ts",
+      "!*.code-workspace",
+      "!LICENSE.md",
+      "!package.json",
+      "!package-lock.json",
+      "!src/",
+      "!e2e/",
+      "main.js",
+      "index.html",
+      "style.css",
+      "script.js"
+    ],
+    "extraFiles": []
+  }
+}
